@@ -1,10 +1,10 @@
 {
   "source": "https://github.com/forcedotcom/sf-skills",
   "ref": "main",
-  "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
-  "version": "1.71.0",
-  "syncedAt": "2026-11-23T17:35:22.1147226Z",
-  "skillCount": 263,
+  "commit": "b757b21a206bd963b747f9088e147f2fb777986a",
+  "version": "1.72.0",
+  "syncedAt": "2026-11-30T18:36:23.0986755Z",
+  "skillCount": 266,
   "skills": [
     "afcc-setup-coordinate",
     "agentforce-architecture-analyze",
@@ -199,6 +199,7 @@
     "platform-widget-generate",
     "sales-agentforce-pipeline-management-configure",
     "sales-call-scoring-configure",
+    "service-add-agents-to-contact-center-create",
     "service-agentforce-channel-configure",
     "service-agentforce-contact-center-coordinate",
     "service-agentforce-human-escalation-configure",
@@ -268,6 +269,8 @@
     "service-omni-supervisor-surface-deploy",
     "service-omni-supervisor-users-create",
     "service-omni-work-skill-routing-configure",
+    "service-remove-agents-from-contact-center-assign",
+    "service-voice-configuration-manage",
     "tableau-next-asset-create"
   ]
 }
